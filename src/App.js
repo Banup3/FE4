@@ -1,4 +1,5 @@
 import logo from './logo.svg';
+import SearchInput from './components/searchinput';
 import './App.css';
 
 function App() {
